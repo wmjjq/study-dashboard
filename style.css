@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "微软雅黑", sans-serif;
+}
+body{
+    background-color: #f0f4f8;
+    padding: 20px;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.header{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2d3748;
+}
+section{
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+h2{
+    margin-bottom: 18px;
+    color: #2b6cb0;
+}
+.form-item{
+    margin-bottom: 16px;
+}
+label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+input{
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 16px;
+}
+button{
+    width: 100%;
+    padding: 12px;
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #2b6cb0;
+}
+.skill-tree #skillBox{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.skill-item{
+    padding: 10px 16px;
+    background: #e8f4ff;
+    border-radius: 8px;
+}
+.chart-area{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.chart-card{
+    min-height: 300px;
+}
+/* 手机适配 */
+@media (max-width:768px){
+    .chart-area{
+        grid-template-columns: 1fr;
+    }
+}
