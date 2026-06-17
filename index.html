@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人学习成长仪表盘</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入图表库Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>AI驱动学习成长仪表盘</h1>
+            <p>记录你的每一步进步</p>
+        </header>
+
+        <!-- 1. 学习录入表单 -->
+        <section class="input-card">
+            <h2>今日学习记录</h2>
+            <form id="studyForm">
+                <div class="form-item">
+                    <label>学习科目</label>
+                    <input type="text" id="subject" placeholder="例如：前端编程、英语" required>
+                </div>
+                <div class="form-item">
+                    <label>学习时长(小时)</label>
+                    <input type="number" step="0.5" min="0.5" id="hour" required>
+                </div>
+                <div class="form-item">
+                    <label>技能掌握进度(%)</label>
+                    <input type="number" min="0" max="100" id="skillRate" required>
+                </div>
+                <button type="submit">保存记录</button>
+            </form>
+        </section>
+
+        <!-- 2. 技能树展示 -->
+        <section class="skill-tree">
+            <h2>技能成长树</h2>
+            <div id="skillBox"></div>
+        </section>
+
+        <!-- 3. 数据图表区域 -->
+        <section class="chart-area">
+            <div class="chart-card">
+                <h3>各科学习时长占比</h3>
+                <canvas id="pieChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>学习时长趋势</h3>
+                <canvas id="lineChart"></canvas>
+            </div>
+        </section>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
